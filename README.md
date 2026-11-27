@@ -27,7 +27,7 @@ This aligns with the [AUR submission guidelines](https://wiki.archlinux.org/titl
 
 | Package | Upstream | Upstream deliverable | AUR |
 |---|---|---|---|
-| [`anker-launcher-bin`](anker-launcher-bin/) | [zororver/anker-launcher](https://github.com/zororver/anker-launcher) | AppImage (`AnkerLauncher-*-x86_64.AppImage`) | [anker-launcher-bin](https://aur.archlinux.org/packages/anker-launcher-bin) |
+| [`anker-launcher-bin`](anker-launcher-bin/) | [ankergames.net/launcher](https://ankergames.net/launcher) | AppImage (`AnkerLauncher-*-x86_64.AppImage`) | [anker-launcher-bin](https://aur.archlinux.org/packages/anker-launcher-bin) |
 
 ## Setup & AUR Publishing
 
